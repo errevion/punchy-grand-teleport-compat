@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "punchy_grand_teleport_compat",
+  "version": "${version}",
+  "name": "Punchy + Grand Teleport Compatibility",
+  "description": "Temporarily suspends the Punchy Moves shoulder camera during Grand Teleport transitions.",
+  "authors": ["Noiverre"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.noiverre.pgtcompat.PunchyGrandTeleportCompat"
+    ]
+  },
+  "mixins": [
+    "punchy-grand-teleport-compat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "punchy_moves": "*",
+    "gtalike_teleport": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.noiverre.pgtcompat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ShoulderCameraControllerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
